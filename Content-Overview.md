@@ -14,6 +14,7 @@ Mods Effected:
 Additional Joy Objects Lite
 Additional Joy Objects Classic
 Alpha Animals
+Architect Icons
 BetterCoolers
 Centralized Climate Control
 Combat Extended
