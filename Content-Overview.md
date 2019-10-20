@@ -72,7 +72,7 @@ More Linkables
 More Planning
 [T] MoreBedsCloth
 Nature's Pretty Sweet
-NeutrainerAIPersonaCrafting
+Neutrainer AI Persona Crafting
 NightVision
 Outdoor Lighting
 PhiClient
