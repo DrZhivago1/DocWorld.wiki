@@ -1,6 +1,7 @@
-A mod of combined patches for Vanilla RimWorld, and my RimWorld mod collection [The Doctor's World](https://steamcommunity.com/sharedfiles/filedetails/?id=1568763074). This mod also patches many mods not currently included in my collection, and can be used without any other mods.
+A mod of combined patches for Vanilla RimWorld, and my RimWorld mod collection [The Doctor's World](https://steamcommunity.com/sharedfiles/filedetails/?id=1568763074).  
+This mod also patches many mods not currently included in my collection, and can be used without any other mods.
 
-The basics are:  
+**The basics are:**  
 * New Architect tabs and organizes Architect menu
 * New drop down menus
 * Balances recipes for various items
