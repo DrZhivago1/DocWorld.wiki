@@ -2,13 +2,13 @@ A mod of combined patches for Vanilla RimWorld, and my RimWorld mod collection [
 
 The basics are:  
 New Architect tabs and organizes Architect menu
-New drop down menus
-Balances recipes for various items
-Underground power conduits
-Enhances miniaturisation abilities
-Increased "stuffable" items
-Lights are now more efficient with power usage
-Greatly improves inter-mod compatibility
+* New drop down menus
+* Balances recipes for various items
+* Underground power conduits
+* Enhances miniaturisation abilities
+* Increased "stuffable" items
+* Lights are now more efficient with power usage
+* Greatly improves inter-mod compatibility
 
 _[Link to Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1568744597)_
 
