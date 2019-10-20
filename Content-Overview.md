@@ -1,18 +1,17 @@
 New Vanilla Content:
 ======================
-
-***
--New Designation categories (Architecht Tab menus): Beds, Culinary, Fences, Husbandry, Storage, Lighting
--New dropdown menus
--Underground power conduits
--Beds require cloth
--Enhanced miniaturisation abilities
--Increased "stuffable" items
--Lights are now more efficient with power usage
+* New Designation categories (Architect Tab menus): Beds, Culinary, Fences, Husbandry, Storage, Lighting
+* New drop down menus
+* Underground power conduits
+* Beds require cloth
+* Enhanced miniaturisation abilities
+* Increased "stuffable" items
+* Lights are now more efficient with power usage
 
 Mods Effected:
 =================
--Additional Joy Objects Lite
+```
+Additional Joy Objects Lite
 Additional Joy Objects Classic
 Alpha Animals
 BetterCoolers
