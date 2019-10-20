@@ -1,5 +1,4 @@
-New Vanilla Content:
-======================
+### New Vanilla Content:
 * New Designation categories (Architect Tab menus): Beds, Culinary, Fences, Husbandry, Storage, Lighting
 * New drop down menus
 * Underground power conduits
@@ -8,8 +7,7 @@ New Vanilla Content:
 * Increased "stuffable" items
 * Lights are now more efficient with power usage
 
-Mods Effected:
-=================
+### Mods Effected:
 ```
 Additional Joy Objects Lite
 Additional Joy Objects Classic
