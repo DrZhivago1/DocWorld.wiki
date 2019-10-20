@@ -1,6 +1,14 @@
 A mod of combined patches for Vanilla RimWorld, and my RimWorld mod collection [The Doctor's World](https://steamcommunity.com/sharedfiles/filedetails/?id=1568763074). This mod also patches many mods not currently included in my collection, and can be used without any other mods.
 
-The basics are: mod moves items to new tabs and organizes layout, balances some recipes for various items, enhances miniaturisation abilities, adds underground power conduits, improves inter-mod compatibility. There are a lot of patches done to the various mods outlined in the [Changelog](https://github.com/DrZhivago1/DocWorld/blob/master/README.md#changelog). I suggest you read there for detailed information.
+The basics are:  
+New Architect tabs and organizes Architect menu
+New drop down menus
+Balances recipes for various items
+Underground power conduits
+Enhances miniaturisation abilities
+Increased "stuffable" items
+Lights are now more efficient with power usage
+Greatly improves inter-mod compatibility
 
 _[Link to Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1568744597)_
 
