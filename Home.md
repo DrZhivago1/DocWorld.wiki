@@ -4,6 +4,7 @@ _**The basics are:**_
 * New Architect tabs and organizes Architect menu
 * New drop down menus
 * Balances recipes for various items
+* Beds require cloth
 * Underground power conduits
 * Enhances miniaturisation abilities
 * Increased "stuffable" items
