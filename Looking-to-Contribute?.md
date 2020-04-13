@@ -1,5 +1,3 @@
-### Special Considerations  
-
 When patching X mod types, exclusions must be added to numerically corresponding Y patch types:  
 
 X:  
