@@ -19,4 +19,4 @@ _[Link to Ludeon](https://ludeon.com/forums/index.php?topic=47165.msg447416#msg4
 
 ![Architect Menu](https://i.imgur.com/R8OMzhl.png)
 ![Organized Tabs](https://i.imgur.com/97oTK59.png)
-![Small Highlights](https://i.imgur.com/KLzds94.png)
+![Small Highlights](https://i.imgur.com/4Adc6c6.png)
