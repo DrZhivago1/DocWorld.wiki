@@ -2,7 +2,10 @@ A mod of combined patches for Vanilla RimWorld, any of the supported mods, and m
 
 _**The basics are:**_  
 * New Architect tabs and organizes Architect menu
+* Custom Architect Icons. Use [Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1195427067) and the [Optional Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1966995052)
 * New drop down menus
+* New biome foragability
+* New usable props [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149)
 * Balances recipes for various items
 * Beds require cloth
 * Underground power conduits
