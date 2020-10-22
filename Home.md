@@ -10,7 +10,7 @@ A mod of combined patches for Vanilla RimWorld, any of the supported mods. This 
 * New biome foraged food types in caravans
 * Beds require cloth
 * Overhauled Architect Menu and Architect Tabs. Alphabetization and organization for hundreds of mods.
-* Custom Architect Icons. Use [Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1195427067) **and ** [Optional Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1966995052).
+* Custom Architect Icons. Use [Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1195427067) **and ** [Optional Icons for Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1966995052).
 * New dropdown menus. Condense similar furniture.
 * Lights are more efficient: 
 > Standing Lamps: 30->20 power consumption  
