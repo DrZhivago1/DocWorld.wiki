@@ -1,6 +1,6 @@
-DocWorld is one of the most ambitious efforts to reorganize RimWorld and RimWorld mods into a cleaner, better functioning, and intuitive system.
-This mod patches hundreds of other mods **and can be used without any other mod**. 
-SCRUB your Rim and you will not regret it.
+DocWorld is one of the most ambitious efforts to reorganize RimWorld and RimWorld mods into a cleaner, better functioning, and intuitive system.  
+This mod patches hundreds of other mods **and can be used without any other mod**.  
+SCRUB your Rim and you will not regret it.  
 
 ## The Basics
 **Use mod settings to disable content and features!!**  
