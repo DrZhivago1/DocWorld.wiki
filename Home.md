@@ -9,7 +9,7 @@ _**The basics are:**_
 * Custom Architect Icons. Use [Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1195427067) **and ** [Optional Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1966995052)
 * New dropdown menus. Condense similar furniture.
 * Lights are more efficient. 
-> Standing Lamps: 20 power consumption, 13 glow 
+> Standing Lamps: 20 power consumption, 13 glow  
 > Sunlamp: 
 
 
