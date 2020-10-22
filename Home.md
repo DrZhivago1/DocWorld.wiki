@@ -1,4 +1,4 @@
-A mod of combined patches for Vanilla RimWorld, any of the supported mods. This mod patches hundreds of other mods **and can be used without any other mods**.
+A mod of combined patches for Vanilla RimWorld, any of the supported mods. This mod patches hundreds of other mods **and can be used without any other mod**.
 
 ## The Basics
 * **Use mod settings to disable content and features!!**
