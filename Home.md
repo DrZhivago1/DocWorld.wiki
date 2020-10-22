@@ -2,25 +2,30 @@ A mod of combined patches for Vanilla RimWorld, any of the supported mods, and m
 
 _**The basics are:**_  
 * **Use mod settings to disable content and features!!**
-* New Original Content: Table Lamps, Underground Conduits, Walled Vitals Monitors
+* New Original Content:
+> Table Lamps (Industrial)
+> Underground Conduits
+> Walled Vitals Monitors (Industrial and Spacer)
 * New biome foraged food types in caravans
 * Beds require cloth
-* Overhauled Architect Menu and Architect Tabs. Alphabetization and organization.
-* Custom Architect Icons. Use [Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1195427067) **and ** [Optional Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1966995052)
+* Overhauled Architect Menu and Architect Tabs. Alphabetization and organization for hundreds of mods.
+* Custom Architect Icons. Use [Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1195427067) **and ** [Optional Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=1966995052).
 * New dropdown menus. Condense similar furniture.
-* Lights are more efficient. 
-> Standing Lamps: 20 power consumption, 13 glow  
-> Sunlamp: 
-
-
-* New usable props [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149)
-* Balances recipes for various items
-* Beds require cloth
-* Underground power conduits
-* Enhances miniaturisation abilities
-* Increased "stuffable" items
-* Lights are now more efficient with power usage
-* Greatly improves inter-mod compatibility
+* Lights are more efficient: 
+> Standing Lamps: 30->20 power consumption
+> Sunlamp: 2900->2000 power consumption, no longer short circuits in the rain
+* More buildings can be minified, hand selected choices from Vanilla and Mods.
+* Glass lights actually require glass. Must use [Glass+Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=826153738)
+* More linkable furniture support for various linkables where sensible.
+* More "stuffed" items with textures:
+> Butcher Table
+> Tool Cabinet
+> Vents
+* New mod textures:
+> Fish Industry
+> Simple Chains: Lumber
+* Props usable as storage from the mod [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149) with [LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896)
+* Greatly improves inter-mod compatibility and fixes some bugs
 
 _[Link to Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1568744597)_
 
