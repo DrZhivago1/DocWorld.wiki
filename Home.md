@@ -5,6 +5,7 @@ A mod of combined patches for Vanilla RimWorld, any of the supported mods. This 
 * New Original Content:
 > Table Lamps (Industrial)  
 > Underground Conduits  
+> Vitals Monitor (Spacer)
 > Walled Vitals Monitors (Industrial and Spacer)  
 * New biome foraged food types in caravans
 * Beds require cloth
