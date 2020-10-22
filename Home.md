@@ -1,7 +1,7 @@
 A mod of combined patches for Vanilla RimWorld, any of the supported mods. This mod patches hundreds of other mods **and can be used without any other mod**.
 
 ## The Basics
-* **Use mod settings to disable content and features!!**
+**Use mod settings to disable content and features!!**  
 * New Original Content:
 > Table Lamps (Industrial)  
 > Underground Conduits  
