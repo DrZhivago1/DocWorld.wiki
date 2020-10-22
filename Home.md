@@ -1,4 +1,4 @@
-A mod of combined patches for Vanilla RimWorld, any of the supported mods, and my RimWorld mod collection [The Doctor's World](https://steamcommunity.com/sharedfiles/filedetails/?id=1568763074). This mod patches many mods not currently included in my collection, **and can be used without any other mods**.
+A mod of combined patches for Vanilla RimWorld, any of the supported mods. This mod patches hundreds of other mods **and can be used without any other mods**.
 
 ## The Basics
 * **Use mod settings to disable content and features!!**
@@ -33,6 +33,6 @@ _[Link to Ludeon](https://ludeon.com/forums/index.php?topic=47165.msg447416#msg4
 
 ***
 
-![Architect Menu](https://i.imgur.com/R8OMzhl.png)
-![Organized Tabs](https://i.imgur.com/97oTK59.png)
-![Small Highlights](https://i.imgur.com/4Adc6c6.png)
+![Architect Menu](https://i.imgur.com/tYdckQM.png)
+![Organized Tabs](https://i.imgur.com/t1w0XZO.png)
+![Small Highlights](https://i.imgur.com/mGka6bY.png)
