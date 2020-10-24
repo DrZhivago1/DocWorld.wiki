@@ -2,11 +2,13 @@ DocWorld is one of the most ambitious efforts to reorganize RimWorld and RimWorl
 
 ## The Basics
 **Use mod settings to disable content and features!!**  
-* New Original Content:
-> Table Lamps (Industrial)  
+**Use [D9 Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541) for more refined features.**
+* New Original Content:  
+> Coolers (Walled Industrial)  
+> Table Lamps (Medieval, Industrial)  
 > Underground Conduits  
-> Vitals Monitor (Spacer)
-> Walled Vitals Monitors (Industrial and Spacer)  
+> Vents (Walled)
+> Vitals Monitors (Spacer, Walled Industrial, Walled Spacer)  
 * New biome foraged food types in caravans
 * Beds require cloth
 * Overhauled Architect Menu and Architect Tabs. Alphabetization and organization for hundreds of mods.
