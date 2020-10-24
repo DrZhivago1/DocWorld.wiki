@@ -7,7 +7,7 @@ DocWorld is one of the most ambitious efforts to reorganize RimWorld and RimWorl
 > Coolers (Walled Industrial)  
 > Table Lamps (Medieval, Industrial)  
 > Underground Conduits  
-> Vents (Walled)
+> Vents (Walled)  
 > Vitals Monitors (Spacer, Walled Industrial, Walled Spacer)  
 * New biome foraged food types in caravans
 * Beds require cloth
