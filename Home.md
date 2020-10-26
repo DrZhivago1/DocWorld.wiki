@@ -38,7 +38,7 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 * More linkable furniture support for various linkables where sensible.
 * Props usable as storage from the mod [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149) with [LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896)
 * New mod textures:
-> Architect Icons
+> Architect Icons  
 > Fish Industry  
 > Simple Chains: Lumber  
 
