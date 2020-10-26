@@ -5,6 +5,20 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 **Use [D9 Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541) for more refined features.**
 ***
 
+* New biome foraged food types in caravans
+* Beds require cloth
+* Overhauled Architect Menu and Architect Tabs. Alphabetization and organization for hundreds of mods.
+* Custom Architect Icons. Use [Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1195427067) **and ** [Optional Icons for Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1966995052).
+* New dropdown menus. Condense similar furniture.
+* More buildings can be minified, hand selected choices from Vanilla and Mods.
+* Glass lights actually require glass. Must use [Glass+Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=826153738)
+* More linkable furniture support for various linkables where sensible.
+* Props usable as storage from the mod [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149) with [LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896)
+* New mod textures:
+> Architect Icons  
+> FishIndustry  
+> Simple Chains: Lumber  
+
 | **Stuffed Items** | **Woody** | **Stony** | **Metallic** |
 | :-------------: | :-------------: | :-------------: | :-------------: |
 | ------------- | ------------- | ------------- | ------------- |
@@ -27,20 +41,6 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 | Walled Coolers | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
 | Walled Vents | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
 | Walled Vitals Monitors | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
-
-* New biome foraged food types in caravans
-* Beds require cloth
-* Overhauled Architect Menu and Architect Tabs. Alphabetization and organization for hundreds of mods.
-* Custom Architect Icons. Use [Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1195427067) **and ** [Optional Icons for Architect Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1966995052).
-* New dropdown menus. Condense similar furniture.
-* More buildings can be minified, hand selected choices from Vanilla and Mods.
-* Glass lights actually require glass. Must use [Glass+Lights](https://steamcommunity.com/sharedfiles/filedetails/?id=826153738)
-* More linkable furniture support for various linkables where sensible.
-* Props usable as storage from the mod [Vanilla Furniture Expanded - Props and Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=2102143149) with [LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896)
-* New mod textures:
-> Architect Icons  
-> FishIndustry  
-> Simple Chains: Lumber  
 
 ![Architect Menu](https://i.imgur.com/tYdckQM.png)
 ![Organized Tabs](https://i.imgur.com/t1w0XZO.png)
