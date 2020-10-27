@@ -10,7 +10,8 @@ An example template of each file documentation is setup below.
 ***
 ***
 ### New Original Content:
-**Use [D9 Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541) for more refined features.**  
+**Use [D9 Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541) for more refined features.**
+
     Coolers
         {This file will contain all coolers. Current tech levels: Industrial}
     Table_Lamps
@@ -21,9 +22,6 @@ An example template of each file documentation is setup below.
         {This file will contain walled vents.}
     Vitals_Monitor
         {This file will contain all vitals monitors. Current tech levels: Industrial, Spacer}
-
-    Vanilla
-        {Industrial tech desk lamp}
 
 ### Biome_Foraging:
 `This file will contain all patches that alter biome foraging. Requires Vanilla Plants Expanded.`
