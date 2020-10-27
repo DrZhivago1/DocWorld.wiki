@@ -1,1 +1,1 @@
-Still figuring out how people can best contribute. Right now GitHub pull requests are best. Chatting is better.
+Still figuring out how people can best contribute. Right now GitHub pull requests are best. Chatting before pulling is better.
