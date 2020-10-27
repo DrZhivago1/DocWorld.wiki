@@ -1,17 +1,17 @@
 It is suggested you load DocWorld low in your mod list if you don't know how to sort. However for specific conflicts created due to patching mods, or adding/changing content, see the notes below.
 *******
-# Known Issues
+### Known Issues
 *******
 - Harmless error logged on game start if [Rimefeller](https://github.com/Dubwise56/Rimefeller) is loaded. This is due to DocWorld removing an architect category and Rimefeller postfixing items back into the removed category.
 - Not an issue, but to get full compatibility with [Simple Chains: Leather](https://github.com/Dubwise56/Rimefeller) you should also use the mod [Universal Fermenter](https://steamcommunity.com/workshop/filedetails/?id=2073225100).
 *******
-# Incompatible With
+### Incompatible With
 ******* 
 [Functional Vanilla Expanded Props](https://steamcommunity.com/sharedfiles/filedetails/?id=2103216991) -- Features are in DocWorld  
 [Simple Chains: Leather UF Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2109934656) -- Features are in DocWorld  
 [VFE Farming - Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=2171392490) -- Features are in DocWorld  
 *******
-# Load Order Rules
+### Load Order Rules
 *******
 - Requires loading below [HH.MaterialsForToolCabinet](https://steamcommunity.com/sharedfiles/filedetails/?id=2222818785)
 - Requires loading below [JPT.OpenTheWindows](https://steamcommunity.com/sharedfiles/filedetails/?id=1971860929)
