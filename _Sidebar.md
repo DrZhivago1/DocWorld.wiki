@@ -3,5 +3,5 @@
   * [Mod Compatibility](https://github.com/DrZhivago1/DocWorld/wiki/Mod-Compatibliity)
   * [Save Compatibility](https://github.com/DrZhivago1/DocWorld/wiki/Save-Compatibility)
 * [Changelog](https://github.com/DrZhivago1/DocWorld/wiki/Changelog)
-* [Credits](https://github.com/DrZhivago1/DocWorld/wiki/Changelog)
+* [Credits](https://github.com/DrZhivago1/DocWorld/wiki/Credits)
   * [Contribution](https://github.com/DrZhivago1/DocWorld/wiki/Looking-to-Contribute%3F)
