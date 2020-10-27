@@ -1,4 +1,4 @@
-It is suggested you load DocWorld as low as possible in your mod list. However for specific conflicts created due to patching mods, or adding/changing content, see the notes below.
+It is suggested you load DocWorld low in your mod list if you don't know how to sort. However for specific conflicts created due to patching mods, or adding/changing content, see the notes below.
 *******
 # Known Issues
 *******
