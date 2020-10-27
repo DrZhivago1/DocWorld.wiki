@@ -1,14 +1,14 @@
-In order to best utilize this, search for a mod name using CTRL+F(or other search function based on your OS). 
-Each file can be toggled in mod settings, nullifying content.
-An example template of each file documentation is setup below.
-
+In order to best utilize this, search for a mod name using CTRL+F(or other search function based on your OS).  
+Each file can be toggled in mod settings, nullifying content.  
+An example template of each file documentation is setup below.  
+  
 ### File_Name:
 `Description of File.`
 
     Mod_Name
         {Content or Mod_Name}
-
-
+  
+  
 *******
 # Mod Features
 *******
