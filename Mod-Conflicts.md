@@ -5,7 +5,7 @@ However for specific conflicts created due to patching mods, or adding/changing 
 ### Known Issues
 *******
 - Harmless error logged on game start if [Rimefeller](https://github.com/Dubwise56/Rimefeller) is loaded. This is due to DocWorld removing an architect category and Rimefeller postfixing items back into the removed category.
-- Not an issue, but to get full compatibility with [Simple Chains: Leather](https://github.com/Dubwise56/Rimefeller) you should also use the mod [Universal Fermenter](https://steamcommunity.com/workshop/filedetails/?id=2073225100).
+- Not a DocWorld issue, but to get full compatibility with [Simple Chains: Leather](https://github.com/Dubwise56/Rimefeller) you should also use the mod [Universal Fermenter](https://steamcommunity.com/workshop/filedetails/?id=2073225100).
 *******
 ### Incompatible With
 ******* 
