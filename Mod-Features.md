@@ -1,8 +1,7 @@
-In order to best utilize this, search for a mod name using CTRL+F(or other search function based on your OS). The template below is an example of how each file documentation is setup.
+In order to best utilize this, search for a mod name using CTRL+F(or other search function based on your OS). 
 Each file can be toggled in mod settings, nullifying content.
-*******
-# Template 
-******* 
+An example template of each file documentation is setup below.
+
 ### File_Name:
 `Description of File.`
 
