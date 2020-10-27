@@ -1,4 +1,6 @@
-It is suggested you load DocWorld low in your mod list if you don't know how to sort. However for specific conflicts created due to patching mods, or adding/changing content, see the notes below.
+First of all, use [RimPy Mod Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158) to sort and manage mods.  
+It is suggested you load DocWorld low in your mod list if you don't know how to sort.  
+However for specific conflicts created due to patching mods, or adding/changing content, see the notes below.  
 *******
 ### Known Issues
 *******
