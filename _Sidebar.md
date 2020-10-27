@@ -1,6 +1,6 @@
 * [Home](https://github.com/DrZhivago1/DocWorld/wiki)
   * [Mod Features](https://github.com/DrZhivago1/DocWorld/wiki/Mod-Features)
-  * [Mod Compatibility](https://github.com/DrZhivago1/DocWorld/wiki/Mod-Compatibliity)
+  * [Mod Coonflicts](https://github.com/DrZhivago1/DocWorld/wiki/Mod-Conflicts)
   * [Save Compatibility](https://github.com/DrZhivago1/DocWorld/wiki/Save-Compatibility)
 * [Changelog](https://github.com/DrZhivago1/DocWorld/wiki/Changelog)
 * [Credits](https://github.com/DrZhivago1/DocWorld/wiki/Credits)
