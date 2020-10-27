@@ -7,11 +7,8 @@ An example template of each file documentation is setup below.
 
     Mod_Name
         {Content or Mod_Name}
-  
-  
-*******
-### Full Overview
-*******
+***
+
 ### New Original Content:
     DocWorld
         {Desk Lamp, Underground Conduit, Designation Categories (Animals, Beds, Culinary, Decor, Fences, Husbandry, Industrial, Lighting, Storage)}
