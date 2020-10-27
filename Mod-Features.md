@@ -9,13 +9,18 @@ An example template of each file documentation is setup below.
         {Content or Mod_Name}
 ***
 ***
-
 ### New Original Content:
-    DocWorld
-        {Desk Lamp, Underground Conduit, Designation Categories (Animals, Beds, Culinary, Decor, Fences, Husbandry, Industrial, Lighting, Storage)}
-
-### Baby_Lamps:
-`This file will contain all baby lamps, to be turned on or off in mod options.`
+**Use [D9 Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541) for more refined features.**
+    Coolers
+        {This file will contain all coolers. Current tech levels: Industrial}
+    Table_Lamps
+        {This file will contain all table lamps. Current tech levels: Medieval, Industrial}
+    Underground_Conduits
+        {This file will contain the underground conduits. They cost the same amount of resources but require 6x the work of Vanilla.}
+    Vents
+        {This file will contain walled vents.}
+    Vitals_Monitor
+        {This file will contain all vitals monitors. Current tech levels: Industrial, Spacer}
 
     Vanilla
         {Industrial tech desk lamp}
