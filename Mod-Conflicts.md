@@ -1,7 +1,8 @@
 First of all, use [RimPy Mod Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1847679158) to sort and manage mods.  
 It is suggested you load DocWorld low in your mod list if you don't know how to sort.  
 However for specific conflicts created due to patching mods, or adding/changing content, see the notes below.  
-*******
+***
+***
 ### Known Issues
 *******
 - Harmless error logged on game start if [Rimefeller](https://github.com/Dubwise56/Rimefeller) is loaded. This is due to DocWorld removing an architect category and Rimefeller postfixing items back into the removed category. Likely related, two floor types "LinoFlagstoneBase" and "LinoTileStoneBase" will be bugged and inconsistently visible in the architect menu.
