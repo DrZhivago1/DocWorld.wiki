@@ -26,7 +26,7 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 | Tool Cabinet | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
 | Vents | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
 
-| **Efficient Lights** | **Power Consumption** | **Misc** |
+| **Efficient Power** | **Power Consumption** | **Misc** |
 | :-------------: | :-------------: | :-------------: |
 | ------------- | ------------- | ------------- |
 | Standing Lamps | 30->20 | - |
