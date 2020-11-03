@@ -2,7 +2,7 @@
 _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWorld mods into a cleaner, better functioning, and intuitive system. This mod patches hundreds of other mods **and can be used without any other mod**. SCRUB your Rim and you will not regret it.  
 
 **Use mod settings to disable content and features!!**  
-**Use [D9 Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541) for more refined features.**
+**Use [D9 Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541).**
 ***
 
 * New biome foraged food types in caravans
