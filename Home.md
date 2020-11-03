@@ -36,7 +36,7 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Stone Chunk Furniture | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - | - | - |
-| Table Lamps | ![RedX](https://i.imgur.com/xo5vblp.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![RedX](https://i.imgur.com/xo5vblp.png) |
+| Table Lamps | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![RedX](https://i.imgur.com/xo5vblp.png) |
 | Underground Conduits | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
 | Vitals Monitors | - | ![RedX](https://i.imgur.com/xo5vblp.png) | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
 | Walled Coolers | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
