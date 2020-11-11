@@ -30,6 +30,13 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 | Walled Vents | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
 | Walled Vitals Monitors | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
 
+## Efficient Power
+| **Item** | **Power Consumption** | **Misc** |
+| :-------------: | :-------------: | :-------------: |
+| ------------- | ------------- | ------------- |
+| Standing Lamps | 30->20 | - |
+| Sunlamp | 2900->2000 | No short circuit in rain |
+
 ## Stuffed Items
 | **Item** | **Woody** | **Stony** | **Metallic** |
 | :-------------: | :-------------: | :-------------: | :-------------: |
@@ -37,10 +44,3 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 | Butcher Table | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
 | Tool Cabinet | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
 | Vents | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
-
-## Efficient Power
-| **Item** | **Power Consumption** | **Misc** |
-| :-------------: | :-------------: | :-------------: |
-| ------------- | ------------- | ------------- |
-| Standing Lamps | 30->20 | - |
-| Sunlamp | 2900->2000 | No short circuit in rain |
