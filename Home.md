@@ -18,6 +18,18 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 > Simple Chains: Lumber  
 > Vanilla Furniture Expanded - Props and Decor  
 
+## New Original Content
+| **Item** | **Neolithic** | **Medieval** | **Industrial** | **Spacer** |
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Stone Chunk Furniture | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - | - | - |
+| Table Lamps | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![RedX](https://i.imgur.com/xo5vblp.png) |
+| Underground Conduits | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
+| Vitals Monitors | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
+| Walled Coolers | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
+| Walled Vents | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
+| Walled Vitals Monitors | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
+
 ## Stuffed Items
 | **Item** | **Woody** | **Stony** | **Metallic** |
 | :-------------: | :-------------: | :-------------: | :-------------: |
@@ -32,18 +44,6 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 | ------------- | ------------- | ------------- |
 | Standing Lamps | 30->20 | - |
 | Sunlamp | 2900->2000 | No short circuit in rain |
-
-## New Original Content
-| **Item** | **Neolithic** | **Medieval** | **Industrial** | **Spacer** |
-| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Stone Chunk Furniture | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - | - | - |
-| Table Lamps | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![RedX](https://i.imgur.com/xo5vblp.png) |
-| Underground Conduits | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
-| Vitals Monitors | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
-| Walled Coolers | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
-| Walled Vents | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
-| Walled Vitals Monitors | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
 
 ![Architect Menu](https://i.imgur.com/tYdckQM.png)
 ![Organized Tabs](https://i.imgur.com/t1w0XZO.png)
