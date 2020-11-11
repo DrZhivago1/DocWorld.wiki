@@ -16,6 +16,7 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 > Architect Icons  
 > FishIndustry  
 > Simple Chains: Lumber  
+> Vanilla Furniture Expanded - Props and Decor
 
 | **Stuffed Items** | **Woody** | **Stony** | **Metallic** |
 | :-------------: | :-------------: | :-------------: | :-------------: |
