@@ -1,6 +1,7 @@
-In order to best utilize this, search for a mod name using CTRL+F(or other search function based on your OS).  
+Consider this a dictionary. In order to best utilize this, search for a mod name using CTRL+F(or other search function based on your OS).  
 Each file can be toggled in mod settings, nullifying content.  
 An example template of each file documentation is setup below.  
+I do not document every detail, but you can get a good idea of which mods interact.  
   
 ### File_Name:
 `Description of File.`
@@ -10,85 +11,37 @@ An example template of each file documentation is setup below.
 ***
 ***
 ### New Original Content:
-**Use [D9 Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541) for more refined features.**
 
     Coolers
         {This file will contain all coolers. Current tech levels: Industrial}
+    Rock_Furniture
+        {This file will contain all stone chunk furniture. Current: 1x1 rock chair, 1x1 rock table}
     Table_Lamps
-        {This file will contain all table lamps. Current tech levels: Medieval, Industrial}
+        {This file will contain all table lamps. Current tech levels: Neolithic, Medieval, Industrial}
     Underground_Conduits
         {This file will contain the underground conduits. They cost the same amount of resources but require 6x the work of Vanilla.}
     Vents
         {This file will contain walled vents.}
     Vitals_Monitor
-        {This file will contain all vitals monitors. Current tech levels: Industrial, Spacer}
+        {This file will contain all vitals monitors. Current tech levels: Medieval, Industrial, Spacer}
 
-### Biome_Foraging:
-`This file will contain all patches that alter biome foraging. Requires Vanilla Plants Expanded.`
+### .Load1_DesignationCategories:
+`This file will contain all patches that replace/change/add Designation Categories in the architect menu for Vanilla and Mods. Most "Designation_Category_..." files depend on this one.`
 
-    Vanilla
-        {VCE_Bearberry(BorealForest/ColdBog), VCE_RawCherry(Tundra), VCE_RawBanana(TropicalRainforest/TropicalSwamp), VCE_RawPricklyPear(AridShrubland)}
-    Lord of the Rims - Elves (Continued)
-        {LotRE_PlantLembas(LotRE_MallornForest)}
-    More Vanilla Biomes
-        {VCE_RawCherry(ZBiome_AlpineMeadow), VCE_RawPlum(ZBiome_CloudForest), VCE_RawPricklyPear(ZBiome_DesertOasis), VCE_RawApple(ZBiome_Grasslands), VCE_RawPeach(ZBiome_Marsh)}
-    Realistic Planets - Fan Update
-        {VCE_Bearberry(RRP_Steppes/RRP_Permafrost), VCE_RawPeach(RRP_Savanna), VCE_RawPricklyPear(RRP_TemperateDesert/RRP_Oasis), VCE_RawApple(RRP_Grassland)}
-    RimUniverse - Biomes
-        {VCE_Bearberry(Permafrost), VCE_RawApple(Grassland), VCE_RawPeach(Savanna), VCE_RawBanana(MoistDeciduousForest)}
-
-### Cloth_Beds:
-`This file will contain all patches that add cloth to bed construction recipes, with conditionals if certain mods are installed.`
-
-    Vanilla
-    Gloomy Furniture
-    Rim Job World
-    RIMkea
-    Vanilla Furniture Expanded
-    Vanilla Furniture Expanded - Spacer Module
-
-### Designation_Category_Fences:
-`This file will contain all patches that effect Fence Designation Categories for Mods.`
-    Architect Expanded - Fences
-        {ArchitectExpandedFence Designation Category removal}
-        {Move items to Fences tab}
-    Clutter Structures
-        {Move items to Fences tab}
-    Extended Woodworking
-        {Move items to Fences tab}
-    Fences And Floors
-    Fences And No Floors
-        {Move items to Fences tab}
-    Gloomy Vanilla
-    Gloomy Vanilla Overhaul
-        {Move items to Culinary, Fences, and Lighting tab}
-    Lord of the Rims - Elves
-        {Move items to Beds, Fences, and Lighting tab}
-    Zen Garden
-        {Move items to Decor, Fences, Floors, Lighting tab}
-    DDA Security and More
-        {Fences And Floors (Continued), Fences And No Floors, Doors Expanded}
-
-
-### Designation_Category_Order:
-`This file will contain all patches that replace/change the visual location of Designation Categories in the architect menu for Vanilla and Mods.`
-
+    DocWorld
+        {Animals, Beds, Culinary, Decor, Husbandry, Industrial, Lighting, Storage}
     Vanilla
         {Floors, Furniture, Power, Production, Joy, Security, Ship, Structure, Temperature, Misc}
     Android Tiers
         {ATPP_DesignationAndroidTiers}
     Boats
         {RimShips}
-    Colony Leadership
-        {LeadershipModTab}
     Dubs Bad Hygiene
         {Hygiene}
     Fertile Fields
         {RFF_Adds}
     Genetic Rim
         {GR_GeneticsTab}
-    Insulation, Insulation (Continued)
-        {Insulation_Desig}
     Jurassic Rimworld
         {JurassicRimworld}
     LWM's Deep Storage
@@ -98,83 +51,11 @@ An example template of each file documentation is setup below.
     Remote Tech
         {rxRemoteTech}
 
-### Designation_Category_Removal:
-`This file will contain all patches that remove Designation Categories for Vanilla and Mods.`
+### .Load2_DesignationCategory_Combined:
+`This file will contain all patches that replace/change Designation Categories(Architect Menu Tabs) in Vanilla and Mods.`
 
     Vanilla
-        {Animals, Industrial, Storage}
-    Alpha Biomes
-        {AB_AlphaBiomesBuildings Designation Category removal}
-    Centralized Climate Control
-        {CentralClimateControl Designation Category removal}
-    Dubs Skylights
-        {skylights Designation Category removal}
-    Fantastic Decor
-        {FantasticDecor Designation Category removal}
-    Fertile Fields
-        {RFF_Farm Designation Category removal}
-    Floor Lights
-        {Lamps Designation Category removal}
-    Flooring and Decorative Options
-        {Decorations Designation Category removal}
-    Give up your building
-        {ZoreTechTool Designation Category removal}
-    OldStyleDeco Designation Category removal
-        {OldStyleDeco Designation Category removal}
-    Glowstone
-        {GLO_Glowstone Designation Category removal}
-    Industrial Rollers
-        {Industrial Designation Category removal}
-    Jurassic Rimworld
-        {AviaryJurassicRimworld Designation Category removal}
-    Medieval - Vanilla
-        {Power and Ship Designation Category removal}
-    More Furniture
-        {ANON2MF Designation Category removal}
-    Natural Paths
-        {NaturalPaths Designation Category removal}
-    Preemptive Strike, Preemptive Strike (Fork)
-        {PES_Reconnaissance Designation Category removal}
-    Project RimFactory Revived
-        {Industrial Designation Category removal}
-    Replimat
-        {Replimat_Replimat Designation Category removal}
-    Revia Race
-        {ReviaCategory Designation Category removal}
-    Rimatomics
-        {Rimatomics Designation Category removal}
-    RimBees
-        {RB_Bees Designation Category removal}
-    Rimefeller
-        {Rimefeller Designation Category removal}
-    RIMkea
-        {RIMkea Designation Category removal}
-    Rimoleum, Rimoleum (Continued)
-        {Rimoleum Designation Category removal}
-    RimPlas, RimPlas (Continued)
-        {RimPlas_FurnDesig Designation Category removal}
-	Smokeleaf Industry Reborn
-		{MSI Designation Category removal}
-	Storage Solutions
-		{CCP_StorageSolutions Designation Category removal}
-    Training Rack
-        {Training_Racks Designation Category removal}
-    Vanilla Furniture Expanded
-        {AOMorefurniture Designation Category removal}
-    Vanilla Furniture Expanded - Props and Decor
-        {PropsandDecor Designation Category removal}
-    VGP Garden Tools
-        {GardenTools Designation Category removal}
-    What The Hack
-        {WTH_Hacking Designation Category removal}
-    Zen Garden
-        {ZEN_Decoration Designation Category removal}
-
-### Designation_Category:
-`This file will contain all patches that replace/change Designation Categories in Vanilla and Mods.`
-
-    Vanilla
-        {Move items to Animals(conditional), Culinary, Decor, Husbandry, Lighting, and Storage(conditional) tab}
+        {Move items to Animals(conditional), Culinary, Decor, Husbandry, Lighting, Orders, and Storage(conditional) tab}
     Advanced Polyamory Beds
         {Move items to Beds tab}
     Alpha Biomes
@@ -187,8 +68,6 @@ An example template of each file documentation is setup below.
         {Move items to Culinary, Husbandry, Lighting, and Storage tab. #storage}
     Ceiling Lights
         {Move items to Husbandry and Lighting tab}
-    Centralized Climate Control
-        {Move items to Temperature tab}
     Chicken Coop
         {Move items to Husbandry tab}
     Chicken Nest
@@ -297,6 +176,8 @@ An example template of each file documentation is setup below.
         {Move items to Husbandry tab}
     Replimat
         {Move items to Culinary tab}
+    Replace Stuff
+        {Add "Replace Stuff" designator to more Vanilla tabs}
     Revia Race
         {Move items to Production tab}
     Rimatomics
@@ -344,6 +225,8 @@ An example template of each file documentation is setup below.
     Utility Columns
         {LightColumnMod}
     Vanilla Brewing Expanded
+        {Move items to Culinary tab}
+    Vanilla Brewing Expanded - Coffees and Teas
         {Move items to Culinary tab}
     Vanilla Cooking Expanded
         {Move items to Culinary tab}
@@ -393,15 +276,166 @@ An example template of each file documentation is setup below.
         {Move items to Husbandry tab}
     What The Hack
         {Move items to Production, and Misc tab}
+    ZARS Production Spots
+        {Move items to Culinary tab}
     Zen Garden
         {Move items to Decor Floors, and Lighting tab}
+    ------------------
+    ------------------
+    ------------------
+    ------------------Various Culinary Support------------------
+    Gloomy Vanilla Overhaul
+        {Gloomy Extra - Kitchen}
+    Universal Fermenter
+        {Vanilla Factions Expanded - Medieval, Vanilla Factions Expanded - Settlers, RimBees}
+    ------------------Various Misc Support------------------
+    Colony Leadership
+        {Move to Misc}
+    ------------------Various Storage Support------------------
+    Gloomy Vanilla Overhaul
+        {LWM's Deep Storage. #storage}
+    Project RimFactory Revived
+        {LWM's Deep Storage. #storage}
+    Replimat
+        {LWM's Deep Storage. #storage}
+    RimPlas
+        {LWM's Deep Storage. #storage}
+    Vanilla Furniture Expanded
+        {LWM's Deep Storage. #storage}
+    Vanilla Furniture Expanded - Farming
+        {LWM's Deep Storage. #storage}
+    Vanilla Furniture Expanded - Spacer Module
+        {LWM's Deep Storage. #storage}
+    ------------------Various Structure Support------------------
+    Insulation, Insulation (Continued)
+        {Rimplas also effected, must load below both}
+
+### .Load3_DesignationCategory_Fences:
+`This file will contain all patches that effect Fence Designation Categories for Mods.`
+    Architect Expanded - Fences
+        {ArchitectExpandedFence Designation Category removal}
+        {Move items to Fences tab}
+    Clutter Structures
+        {Move items to Fences tab}
+    Extended Woodworking
+        {Move items to Fences tab}
+    Fences And Floors
+    Fences And No Floors
+        {Move items to Fences tab}
+    Gloomy Vanilla
+    Gloomy Vanilla Overhaul
+        {Move items to Culinary, Fences, and Lighting tab}
+    Lord of the Rims - Elves
+        {Move items to Beds, Fences, and Lighting tab}
+    Zen Garden
+        {Move items to Decor, Fences, Floors, Lighting tab}
+    DDA Security and More
+        {Fences And Floors (Continued), Fences And No Floors, Doors Expanded}
+
+### .Load4_DesignationCategory_Removal:
+`This file will contain all patches that remove Designation Categories(Architect Menu Tabs) for Vanilla and Mods.`
+
+    Vanilla
+        {Animals, Industrial, Storage}
+    Alpha Biomes
+        {AB_AlphaBiomesBuildings Designation Category removal}
+    Colony Leadership
+        {LeadershipModTab Designation Category removal}
+    Dubs Skylights
+        {skylights Designation Category removal}
+    Fantastic Decor
+        {FantasticDecor Designation Category removal}
+    Fertile Fields
+        {RFF_Farm Designation Category removal}
+    Floor Lights
+        {Lamps Designation Category removal}
+    Flooring and Decorative Options
+        {Decorations Designation Category removal}
+    Give up your building
+        {ZoreTechTool Designation Category removal}
+    OldStyleDeco Designation Category removal
+        {OldStyleDeco Designation Category removal}
+    Glowstone
+        {GLO_Glowstone Designation Category removal}
+    Industrial Rollers
+        {Industrial Designation Category removal}
+    Insulation, Insulation (Continued)
+        {Insulation_Desig Designation Category removal}
+    Jurassic Rimworld
+        {AviaryJurassicRimworld Designation Category removal}
+    Medieval - Vanilla
+        {Power and Ship Designation Category removal}
+    More Furniture
+        {ANON2MF Designation Category removal}
+    Natural Paths
+        {NaturalPaths Designation Category removal}
+    Preemptive Strike, Preemptive Strike (Fork)
+        {PES_Reconnaissance Designation Category removal}
+    Project RimFactory Revived
+        {Industrial Designation Category removal}
+    Replimat
+        {Replimat_Replimat Designation Category removal}
+    Revia Race
+        {ReviaCategory Designation Category removal}
+    Rimatomics
+        {Rimatomics Designation Category removal}
+    RimBees
+        {RB_Bees Designation Category removal}
+    Rimefeller
+        {Rimefeller Designation Category removal}
+    RIMkea
+        {RIMkea Designation Category removal}
+    Rimoleum, Rimoleum (Continued)
+        {Rimoleum Designation Category removal}
+    RimPlas, RimPlas (Continued)
+        {RimPlas_FurnDesig Designation Category removal}
+	Smokeleaf Industry Reborn
+		{MSI Designation Category removal}
+	Storage Solutions
+		{CCP_StorageSolutions Designation Category removal}
+    Training Rack
+        {Training_Racks Designation Category removal}
+    Vanilla Furniture Expanded
+        {AOMorefurniture Designation Category removal}
+    Vanilla Furniture Expanded - Props and Decor
+        {PropsandDecor Designation Category removal}
+    VGP Garden Tools
+        {GardenTools Designation Category removal}
+    What The Hack
+        {WTH_Hacking Designation Category removal}
+    Zen Garden
+        {ZEN_Decoration Designation Category removal}
+
+### Biome_Foraging:
+`This file will contain all patches that alter biome foraging. Requires Vanilla Plants Expanded.`
+
+    Vanilla
+        {VCE_Bearberry(BorealForest/ColdBog), VCE_RawCherry(Tundra), VCE_RawBanana(TropicalRainforest/TropicalSwamp), VCE_RawPricklyPear(AridShrubland)}
+    Lord of the Rims - Elves (Continued)
+        {LotRE_PlantLembas(LotRE_MallornForest)}
+    More Vanilla Biomes
+        {VCE_RawCherry(ZBiome_AlpineMeadow), VCE_RawPlum(ZBiome_CloudForest), VCE_RawPricklyPear(ZBiome_DesertOasis), VCE_RawApple(ZBiome_Grasslands), VCE_RawPeach(ZBiome_Marsh)}
+    Realistic Planets - Fan Update
+        {VCE_Bearberry(RRP_Steppes/RRP_Permafrost), VCE_RawPeach(RRP_Savanna), VCE_RawPricklyPear(RRP_TemperateDesert/RRP_Oasis), VCE_RawApple(RRP_Grassland)}
+    RimUniverse - Biomes
+        {VCE_Bearberry(Permafrost), VCE_RawApple(Grassland), VCE_RawPeach(Savanna), VCE_RawBanana(MoistDeciduousForest)}
+
+### Cloth_Beds:
+`This file will contain all patches that add cloth to bed construction recipes, with conditionals if certain mods are installed.`
+
+    Vanilla
+    Gloomy Furniture
+    Rim Job World
+    RIMkea
+    Vanilla Furniture Expanded
+    Vanilla Furniture Expanded - Spacer Module
     
 ### Dropdown_Designator:
 `This file will contain all patches that replace/change dropdown menus for Vanilla and Mods. Split between Non-Conditional and Conditional patches.`
 
 #### Conditional Section:
     Vanilla
-        {Battery, Cooler, Deep Drill, Fermenting Barrel, Geothermal, Heater, Hydroponics, Machining, Smelter, Solar, Tool Cabinet, Transport Pod, Vitals Monitor, Wind Generator}
+        {Battery, Deep Drill, Fermenting Barrel, Geothermal, Heater, Hydroponics, Machining, Smelter, Solar, Tool Cabinet, Transport Pod, Vitals Monitor, Wind Generator}
 
 #### Unconditional Section:
     Vanilla
@@ -429,7 +463,7 @@ An example template of each file documentation is setup below.
     Genetic Rim
         {GR_CryostabilizedEngine, GR_NitroMilkTrap, GR_HugeBearRug, GR_HugeBearCatRug, GR_WolfRug, GR_MuffaloRug}
     Glass+Lights
-        {Cieling Lamps, GlassMonitorLarge, FueledGlassworkTable, GlassworkTable, ReinforcedGlassworkTable}
+        {Cieling Lamps, GlassMonitorLarge, FueledGlassworkTable, GlassworkTable, ReinforcedGlassworkTable, Vanilla Furniture Expanded - Spacer Module}
     JetPack, JetPack (Continued)
         {JPKerosene_Generator}
     Large Animal Beds
@@ -472,6 +506,8 @@ An example template of each file documentation is setup below.
         {BeamCannonSatellitePodSW, KineticBombardmentSatellitePodSW}
     Utility Columns
         {OrbitalTradeBeacon, OrbitalTradeColumnMod}
+    Vanilla Books Expanded
+        {VBE_WritersTable, VBE_TypewritersTable}
     Vanilla Brewing Expanded
         {VBE_AmbrandyDistillery, VBE_WhiskeyCask, VBE_TequilaBarrel, VBE_VodkaDrum, VBE_GinStill}
     Vanilla Furniture Expanded - Power
@@ -492,12 +528,14 @@ An example template of each file documentation is setup below.
         {}
     Wall Vitals Monitor
         {Wall_M_VitalsMonitor}
+    ZARS Production Spots
+        {Thanks For All The Fish}
 
 ### Efficient_Lights:
 `This file will contain all patches that replace/change the power consumption for lights in Vanilla and Mods.`
 
     Vanilla
-        {basePowerConsumption for Standing Lamps is 20, glowRadius for Standing Lamps is 13, basePowerConsumption for SunLamp is 2000,  SunLamp does not short circuit in rain}
+        {basePowerConsumption for Standing Lamps is 20, basePowerConsumption for SunLamp is 2000,  SunLamp does not short circuit in rain}
 
 ### Enhanced_Miniaturisation:
 `This file will contain all patches that replace/change the ability to miniaturize objects for Vanilla and Mods.`
@@ -518,6 +556,8 @@ An example template of each file documentation is setup below.
         {ElectricTableRepair}
     RimPlas
         {RPGrapheneSolarGenerator, RPGrapheneWindTurbine}
+    Simple Chains: Lumber
+        {Owl_CarpentersTrestle, Owl_WoodDryingRack}
     Smokeleaf Industry Reborn
         {HempSolarGenerator, HempolineGenerator}
     Vanilla Factions Expanded - Settlers
@@ -536,6 +576,8 @@ An example template of each file documentation is setup below.
         {Ceiling light and Grow light require glass}
     Dubs Bad Hygiene
         {Ceiling Fans require glass}
+    Dubs Skylights
+        {Skylights require glass. Also removes "Dubs Skylights" glass resource.}
     Glitter Tech
     Glitter Tech (No Surgery)
         {Floodlight requires glass}
@@ -573,12 +615,14 @@ An example template of each file documentation is setup below.
         {Vanilla EndTable support. Vanilla Furniture Expanded remove redundancy.}
     Smokeleaf Industry Reborn
         {RimPlas (Continued), Vanilla Furniture Expanded - Production}
+    Sparkling Worlds - Full Mod / Sparkling Worlds - Modular Core - Reduced features
+        {Rimatomics}
     Vanilla Furniture Expanded
         {Vanilla EndTable support}
     Vanilla Furniture Expanded - Medical Module
         {Vanilla VitalsMonitor support}
     Vanilla Furniture Expanded - Production
-        {Apothecary (Continued), Medical System Expansion - Revived, What the hack?!, Sparkling Worlds - Full Mod, Sparkling Worlds - Modular Core - Reduced features}
+        {Apothecary (Continued), Medical System Expansion - Revived, What the hack?!, Rimatomics, Sparkling Worlds - Full Mod, Sparkling Worlds - Modular Core - Reduced features, Swords (Continued)}
     Vanilla Furniture Expanded - Spacer Module
         {Vanilla EndTable support}
     Wall Vitals Monitor
@@ -587,12 +631,10 @@ An example template of each file documentation is setup below.
 ### Misc:
 `This file will contain all miscellaneous patches that replace/change all sorts of things from various mods.`
 
-    Combat Training
-        {Remove random breakdowns of dummy}
+    Vanilla
+        {Add a melting mechanoid recipe for low tech colonies, Allow butcher spot and crafting spot to be placed on furniture}
     Expanded Roofing
         {Get rid of the annoying square shadows with glass roof}
-    Extended Storage
-        {Put Extended Storage behind Complex Furniture Tech (excluding food basket and wooden pallet)}
     Fish Industry
         {Allow rotation of aquaculture basin (microfungus texture edited due to this), Stuff the pier}
     Fishing Nets
@@ -601,14 +643,14 @@ An example template of each file documentation is setup below.
         {Make gas lamps from require chemfuel}
     Industrialisation
         {Patch Vanilla paved tile flooring}
+    Lulu's Bones and Chitin
+        {Bring Lulu's bones closer to Vanilla wood stats}
     Mamuffalo
         {Use Vanilla muffalo leather}
     Open The Windows
         {Allow regular windows to be made of stone}
     Power Switch
         {Remove hidden conduits}
-    Replace Stuff
-        {Add "Replace Stuff" designator to more Vanilla tabs}
     RIMkea
         {Nerf RIMkea furniture comfort and beauty}
     Rim of Madness - Bones
@@ -619,10 +661,10 @@ An example template of each file documentation is setup below.
 		{Healroot recipes onto production benches}
 	Simple Chains: Leather
 		{Increase Max Capacity of tanning vat, Vanilla animal leather replacement}
+    Simple Chains: Lumber
+        {Make green lumber stats in-line with Vanilla lumber}
 	Simple Chains: Steel
 		{Create Bulk Recipes for steel}
-	Smoked meat
-		{Make Smoked meat available after researching Pemmican, and hide the Smokehouse behind Complex Furniture}
 	Save Our Ship 2
 		{Increase pod launcher range}
     Vanilla Armour Expanded
@@ -648,7 +690,7 @@ An example template of each file documentation is setup below.
     Empire
         {Realistic Planets - Fan Update}
     Expanded Materials - Metals
-        {Fertile Fields [1.1], [WD] Simple Coal}
+        {Simple Chains: Lumber}
     Expanded Woodworking
         {Simple Chains: Leather, Survivalist's Additions}
     Extended Storage
@@ -658,13 +700,15 @@ An example template of each file documentation is setup below.
     Floored
         {Simply More Bridges (Continued)}
     Glass+Lights
-        {Dubs Skylights, Vanilla Furniture Expanded - Spacer Module, Raise The Roof, Rimatomics}
+        {Raise The Roof, Rimatomics}
     Gloomy Vanilla Overhaul
-        {LWM's Deep Storage, Gloomy Extra - Kitchen}
+        {Gloomy Extra - Kitchen}
     Harvest Organs Post Mortem
         {Alpha Animals, VGP Garden Medicine}
     Industrial Age - Objects and Furniture
         {VGP Garden Gourmet, Lord of the Rims - Dwarves (Continued), Lord of the Rims - Elves (Continued), Vanilla Furniture Expanded}
+    Lulu's Bones and Chitin
+        {Simple Chains: Lumber, Vanilla Factions Expanded - Insectoids}
     Medical Training
         {Thanks For All The Fish}
     [T] MoreFloors
@@ -675,26 +719,22 @@ An example template of each file documentation is setup below.
         {Expanded Woodworking}
     Repair Workbench
         {[LC] Survival Tools}
-    Replimat
-        {LWM's Deep Storage}
     Rimatomics
         {Vanilla Furniture Expanded - Power, Sparkling Worlds - Full Mod, Sparkling Worlds - Modular Core - Reduced features}
     RIMkea
         {Stuffed Floors}
     RimOverhaul
         {Simple Chains: Leather}
-    RimPlas
-        {Insulation, Insulation (Continued), LWM's Deep Storage. #storage}
     Simple Chains: Leather
         {[SYR] Universal Fermenter, Vanilla Animals Expanded — Arid Shrubland, Vanilla Animals Expanded — Desert, Vanilla Animals Expanded — Ice Sheet, Vanilla Animals Expanded — Tropical Rainforest, Vanilla Factions Expanded - Vikings}
+    Simple Chains: Lumber
+        {Vanilla Furniture Expanded}
 	Simple Chains: Steel
 		{Coal, Charcoal, Atlas Materials, Simple Coal, Xenite Industries, Medieval Times, Survivalist Additions}
-	Simple Concrete
-		{Simply More Bridges, Roads of the Rim}
-	Simply More Bridges
-		{Industrialisation, Roads of the Rim, Simple Concrete}
+	Simply More Bridges (Continued)
+        {Roads of the Rim, Roads of the Rim (Continued), Simple Concrete, Industrialisation}
     Slightly More Realistic Wool Production Revived
-        {Vanilla Animals Expanded — Extreme Desert, Vanilla Animals Expanded — Tundra}
+        {[HLX] ReGrowth - Extinct Animals Pack, Vanilla Animals Expanded — Extreme Desert, Vanilla Animals Expanded — Tundra, Vanilla Factions Expanded - Vikings}
     Smokeleaf Industry Reborn
         {Vanilla Brewing Expanded}
     Standalone Hot Spring
@@ -710,27 +750,31 @@ An example template of each file documentation is setup below.
     Vanilla Factions Expanded - Vikings
         {Dragons Not Included}
     Vanilla Furniture Expanded
-        {Simple Chains: Leather, LWM's Deep Storage, Misc. Training, Combat Training, Fertile Fields. #storage}
-    Vanilla Furniture Expanded - Farming
-        {LWM's Deep Storage. #storage}
+        {Simple Chains: Leather, Misc. Training, Combat Training, Fertile Fields}
     Vanilla Furniture Expanded - Production
         {Apothecary (Continued), Medical System Expansion - Revived, Smokeleaf Industry Reborn, What the hack?!}
     Vanilla Furniture Expanded - Spacer Module
-        {LWM's Deep Storage, [WD] Reinforced Doors. #storage}
+        {[WD] Reinforced Doors}
     Vanilla Weapons Expanded
         {Dragons Not Included}
-    VGP Garden Fabrics
-        {Vanilla Animals Expanded — Extreme Desert, Vanilla Animals Expanded — Tundra, Vanilla Animals Overhaul Reloaded, MendAndRecycle, SeedsPlease}
+    VGP Garden Fabrics / VGP Garden Fabrics Simplified
+        {Vanilla Animals Expanded — Extreme Desert, Vanilla Animals Expanded — Tundra, Vanilla Factions Expanded - Vikings, [HLX] ReGrowth - Extinct Animals Pack, Vanilla Animals Overhaul Reloaded, MendAndRecycle, SeedsPlease}
     ZARS Production Spots
         {Thanks For All The Fish}
 
 ### Research_Projects:
 `This file will contain all patches that replace/change research requirements for Vanilla and Mods.`
 
+    Aquarium (Continued)
+        {Allow you to feed your pet fish in Medieval era}
     Dragons Not Included
         {Change armor research}
+    Extended Storage
+        {Put Extended Storage behind Complex Furniture Tech (excluding food basket and wooden pallet)}
+    Fertile Fields [1.1]
+        {Allow all terraforming in Medieval era}
     Glass+Lights
-        {Disallow lights until electricity is researched, Remove Redundancies}
+        {Disallow lights until electricity is researched, Remove Redundancies, Vanilla Furniture Expanded - Spacer Module}
     High Tech Laboratory Facilities (Continued)
         {Require Research for countertop}
     Industrial Age - Objects and Furniture
@@ -739,33 +783,32 @@ An example template of each file documentation is setup below.
         {Rollers require complex furniture and electricity}
     Medieval Madness: Tools of the Trade
         {Change weapon requirements}
+    Medieval Medicines
+        {Unlock drug lab buildable at first medicine research}
     RoofBomb
         {Shaped Charges require IEDs}
+	Smoked meat
+		{Make Smoked meat available after researching Pemmican, and hide the Smokehouse behind Complex Furniture}
 
 ### Stuffed_Items:
 `This file will contain all patches that replace/change item stuffability for Vanilla and Mods.`
 
     Vanilla
-        {Vent, Butcher Table}
+        {Vent, Butcher Table, Tool Cabinet}
 
 ### Textures:
 `This file will contain all patches that replace/change textures for Vanilla and Mods.`
 
-    BetterCoolers
-        {New art assets applied:  Newer cooler graphic from RedistHeat}
     Fishing Industry
         {New art assets applied: FishingPier x6, FishingPierSpawner, MenuIcon_FishingPierSpawner, MicroFungus}
     Simple Chains: Lumber
         {New art assets applied: Trestle}
 
-### Underground_Conduits:
-`This file will contain the Underground Conduits. They cost the same amount of resources but require 6x the work of Vanilla.`
-
 ### VFE_Usable_Props:
-`This file will contain all patches that alter Vanilla Furniture Expanded - Props and Decor. Requires LWM's Deep Storage for most changes. Since this is a large overhaul of one specific mod, I deemed it worthy to have it's own file.`
+`This file will contain all patches that alter Vanilla Furniture Expanded - Props and Decor. Requires LWM's Deep Storage for most changes. Dropped individual mod item storage support, now storage items are able to store everything but size limits still apply, roleplay as you wish.`
 
     Vanilla Furniture Expanded - Props and Decor
-        {LWM's Deep Storage, Dubs Bad Hygiene, Fertile Fields [1.1], Rimatomics, Rimefeller, [D] Thermodynamics - Hot Meals, Vanilla Factions Expanded - Medieval, Vanilla Factions Expanded - Vikings}
+        {LWM's Deep Storage, Dubs Bad Hygiene, Primitive Storage, RimFridge, [D] Thermodynamics - Hot Meals}
 
 *******
 # Supported Mods in RimWorld 1.2
@@ -777,12 +820,11 @@ Alpha Biomes
 Animal Medical Bed
 Apothecary
 Apothecary (Continued)
+Aquarium (Continued)
 Architect Expanded - Fences
 Atlas Materials
-BetterCoolers
 CTS - Complete Tech Solutions
 Ceiling Lights
-Centralized Climate Control
 Ceramics
 Change Dresser
 Charcoal
@@ -850,6 +892,7 @@ Large Animal Beds
 Larger Solar Panels
 Lord of the Rims - Dwarves (Continued)
 Lord of the Rims - Elves (Continued)
+Lulu's Bones and Chitin
 MBS Faux Rock Wall
 Mechalit Core
 Medical Supplements
@@ -857,6 +900,7 @@ Medical Supplements (Continued)
 Medical System Expansion - Revived
 Medical Training
 Medieval - Vanilla
+Medieval Medicines
 Medieval Times
 Medieval Times Unofficial
 MendAndRecycle
@@ -882,6 +926,7 @@ Polyamory Beds (Vanilla Edition)
 Power Switch
 Preemptive Strike
 Preemptive Strike (Fork)
+Primitive Storage
 Project RimFactory Revived
 Questionable Ethics Enhanced
 RIMkea
@@ -898,6 +943,7 @@ Revia Race
 Rim Cuisine 2
 Rim of Madness - Bones
 RimBees
+RimFridge
 RimJobWorld
 RimOverhaul
 RimPlas
@@ -914,6 +960,7 @@ Save Our Ship 2
 Science Never Stops: Ambition of the Cosmic
 SeedsPlease
 Simple Chains: Leather
+Simple Chains: Lumber
 Simple Chains: Steel
 Simple Coal
 Simple Concrete
@@ -941,6 +988,7 @@ VFE-Production
 VGP Garden Canning
 VGP Garden Drinks
 VGP Garden Fabrics
+VGP Garden Fabrics Simplified
 VGP Garden Gourmet
 VGP Garden Medicine
 VGP Garden Tools
@@ -954,6 +1002,9 @@ Vanilla Animals Expanded — Tropical Rainforest
 Vanilla Animals Expanded — Tundra
 Vanilla Animals Overhaul Reloaded
 Vanilla Armour Expanded
+Vanilla Books Expanded
+Vanilla Brewing Expanded
+Vanilla Brewing Expanded - Coffees and Teas
 Vanilla Cooking Expanded
 Vanilla Cooking Expanded - Stews
 Vanilla Cooking Expanded - Sushi
