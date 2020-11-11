@@ -9,7 +9,7 @@ However for specific conflicts created due to patching mods, or adding/changing 
 
 - Any mod that makes items stuffable(meaning they can be made from multiple material types) that are either:
 1. In a dropdown menu
-2. Already stuffed by DocWorld
+2. Already stuffed by DocWorld  
 
 - Not a DocWorld issue, but to get full compatibility with [Simple Chains: Leather](https://github.com/Dubwise56/Rimefeller) you should also use the mod [Universal Fermenter](https://steamcommunity.com/workshop/filedetails/?id=2073225100).
 *******
