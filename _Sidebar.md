@@ -1,4 +1,4 @@
-* [Home](https://github.com/DrZhivago1/DocWorld/wiki)
+* [Overview](https://github.com/DrZhivago1/DocWorld/wiki)
   * [Mod Features](https://github.com/DrZhivago1/DocWorld/wiki/Mod-Features)
   * [Mod Conflicts](https://github.com/DrZhivago1/DocWorld/wiki/Mod-Conflicts)
   * [Save Compatibility](https://github.com/DrZhivago1/DocWorld/wiki/Save-Compatibility)
