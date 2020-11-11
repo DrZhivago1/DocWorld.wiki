@@ -26,13 +26,15 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 | Tool Cabinet | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
 | Vents | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
 
-| **Efficient Power** | **Power Consumption** | **Misc** |
+## Efficient Power
+| **Item** | **Power Consumption** | **Misc** |
 | :-------------: | :-------------: | :-------------: |
 | ------------- | ------------- | ------------- |
 | Standing Lamps | 30->20 | - |
 | Sunlamp | 2900->2000 | No short circuit in rain |
 
-| **New Custom Items** | **Neolithic** | **Medieval** | **Industrial** | **Spacer** |
+## New Original Content
+| **Item** | **Neolithic** | **Medieval** | **Industrial** | **Spacer** |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Stone Chunk Furniture | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - | - | - |
