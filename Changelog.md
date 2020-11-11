@@ -1,5 +1,51 @@
 _Version(DD/MM/YYYY)_  
 ****
+**v1.2.2.18 (11/11/2020)**
+```
+Catching up with documentation
+
+General Notes:
+Restructured file loading
+Updated mod settings
+Remove Floor Order now appears in Order tab
+Crafting and Butcher spot placeable over furniture
+add melting mechanoid recipe to smelter for mid-tier tech
+stuffed tool cabinet
+
+New Content:
+Coolers
+Rock furniture
+Table Lamps
+Vents
+Vitals Monitors
+
+Some Mod Changes (not all):
+Colony Leadership -- integrated into misc Table
+Insulation (Continued) -- integrated into structure Table
+Centralized Climate Control -- designation category changes no longer needed
+VBE - Coffees and Teas -- supported
+ZARS Production Spots -- moved brewing spot to culinary
+Glass+Lights -- recipe updates
+Sparkling Worlds - Full Mod / Sparkling Worlds - Modular Core - Reduced features -- rimatomics supported
+Lulu's Bones and Chitin -- balance bone stats
+Simple Chains: Lumber -- balance wood stats
+Aquarium (Continued) -- research levels
+VGP Garden Fabrics / VGP Garden Fabrics Simplified -- support more mods
+Medieval Medicines -- unlock drug bench
+VFE_Usable_Props -- added many more items and dropped storage type support (store anything)
+
+New Mod Support:
+Aquarium (Continued)
+Lulu's Bones and Chitin
+Medieval Medicines
+Primitive Storage
+RimFridge
+Simple Chains: Lumber
+VGP Garden Fabrics Simplified
+Vanilla Books Expanded
+Vanilla Brewing Expanded
+Vanilla Brewing Expanded - Coffees and Teas
+```
 **v1.2.2.0 (10/10/2020)**
 ```
 * Brand new mod options to toggle features
