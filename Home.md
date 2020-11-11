@@ -44,7 +44,3 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 | ------------- | ------------- | ------------- |
 | Standing Lamps | 30->20 | - |
 | Sunlamp | 2900->2000 | No short circuit in rain |
-
-![Architect Menu](https://i.imgur.com/tYdckQM.png)
-![Organized Tabs](https://i.imgur.com/t1w0XZO.png)
-![Small Highlights](https://i.imgur.com/mGka6bY.png)
