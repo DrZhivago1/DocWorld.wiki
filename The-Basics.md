@@ -1,4 +1,3 @@
-## The Basics
 _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWorld mods into a cleaner, better functioning, and intuitive system. This mod patches hundreds of other mods. SCRUB your Rim and you will not regret it.  
 
 **Use mod settings to disable content and features!!**  
