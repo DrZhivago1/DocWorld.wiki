@@ -18,6 +18,7 @@ However for specific conflicts created due to patching mods, or adding/changing 
 [Functional Vanilla Expanded Props](https://steamcommunity.com/sharedfiles/filedetails/?id=2103216991) -- Features are in DocWorld  
 [Simple Chains: Leather UF Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2109934656) -- Features are in DocWorld  
 [VFE Farming - Dubs Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=2171392490) -- Features are in DocWorld  
+[[D] Simple Chains: Leather UF Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2109934656) -- Features are in DocWorld
 *******
 ### Load Order Rules
 *******
@@ -28,6 +29,7 @@ However for specific conflicts created due to patching mods, or adding/changing 
 - Requires loading below [NanoCE.GlassLights](https://steamcommunity.com/sharedfiles/filedetails/?id=826153738)
 - Requires loading below [Nif.ArchitectExpanded.FencesTabPatch](https://steamcommunity.com/sharedfiles/filedetails/?id=2050863037)
 - Requires loading below [Oreno.VFEFarming.VGPGardenTools](https://steamcommunity.com/sharedfiles/filedetails/?id=2173218958)
+- Requires loading below [OskarPotocki.VanillaFactionsExpanded.MedievalModule](https://steamcommunity.com/sharedfiles/filedetails/?id=2023513450)
 - Requires loading below [Owlchemist.GloomyVanilla](https://steamcommunity.com/sharedfiles/filedetails/?id=1697864590)
 - Requires loading below [Owlchemist.SimpleChains.Leather](https://steamcommunity.com/workshop/filedetails/?id=1713884017)
 - Requires loading below [Owlchemist.SimpleChains.Lumber](https://steamcommunity.com/sharedfiles/filedetails/?id=1708709952)
@@ -36,6 +38,7 @@ However for specific conflicts created due to patching mods, or adding/changing 
 - Requires loading below [VanillaExpanded.VBrewE](https://steamcommunity.com/sharedfiles/filedetails/?id=2186560858)
 - Requires loading below [VanillaExpanded.VFEFarming](https://steamcommunity.com/sharedfiles/filedetails/?id=1957158779)
 - Requires loading below [cucumpear.animalbeds](https://steamcommunity.com/sharedfiles/filedetails/?id=1111387020)
+- Requires loading below [dninemfive.d9framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541)
 - Requires loading below [jamaicancastle.RF.fertilefields](https://ludeon.com/forums/index.php?topic=46165.msg439107#msg439107)
 - Requires loading below [sarg.alphabiomes](https://steamcommunity.com/sharedfiles/filedetails/?id=1841354677)
 - Requires loading below [spdskatr.projectrimfactory](https://steamcommunity.com/sharedfiles/filedetails/?id=2033979700)
