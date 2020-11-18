@@ -13,6 +13,10 @@ However for specific conflicts created due to patching mods, or adding/changing 
 
 - Not a DocWorld issue, but to get full compatibility with [Simple Chains: Leather](https://github.com/Dubwise56/Rimefeller) you should also use the mod [Universal Fermenter](https://steamcommunity.com/workshop/filedetails/?id=2073225100).
 *******
+### Dependent On
+******* 
+[D9 Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2037445541)
+*******
 ### Incompatible With
 ******* 
 [Functional Vanilla Expanded Props](https://steamcommunity.com/sharedfiles/filedetails/?id=2103216991) -- Features are in DocWorld  
