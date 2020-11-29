@@ -1,5 +1,15 @@
 _Version(DD/MM/YYYY)_  
 ****
+**v1.2.2.23 (29/11/2020)**
+```
+A bit of mod patches getting cleaned up/moved to proper settings
+Some patches removed in preparing for DUR, the next depednency
+
+CTS - Complete Tech Solutions (Continued) -- mod name update
+Vanilla Weapons Expanded -- Balance Tools
+Expanded Materials - Metals -- Iron resource cost changes to production benches
+More Planning -- Circle And Oval items moved to Planning
+```
 **v1.2.2.18 (11/11/2020)**
 ```
 Catching up with documentation
