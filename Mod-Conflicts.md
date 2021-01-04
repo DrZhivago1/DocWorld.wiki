@@ -5,15 +5,16 @@ However for specific conflicts created due to patching mods, or adding/changing 
 ***
 ### Known Issues
 *******
-- Harmless error logged on game start if [Rimefeller](https://github.com/Dubwise56/Rimefeller) is loaded. This is due to DocWorld removing an architect category and Rimefeller postfixing items back into the removed category. Likely related, two floor types "LinoFlagstoneBase" and "LinoTileStoneBase" will be bugged and inconsistently visible in the architect menu.
-
-- If using [Storage Solutions](https://steamcommunity.com/sharedfiles/filedetails/?id=895944018) and [LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896) you will have duplicate Storage categories. This has nothing to do with DocWorld, but I do not remove the extra category b/c it's required for SS to function.
 
 - Vanilla RimWorld does not properly account for dropdowns. This may lead to some architect gizmos improperly displayed on a game load, as the dropdown has not yet been selected. Select the dropdown and things will be normalized.
 
 - Any mod that makes items stuffable(meaning they can be made from multiple material types) that are either:
 > - In a dropdown menu
 > - Already stuffed by DocWorld  
+
+- Harmless error logged on game start if [Rimefeller](https://github.com/Dubwise56/Rimefeller) is loaded. This is due to DocWorld removing an architect category and Rimefeller postfixing items back into the removed category. Likely related, two floor types "LinoFlagstoneBase" and "LinoTileStoneBase" will be bugged and inconsistently visible in the architect menu.
+
+- If using [Storage Solutions](https://steamcommunity.com/sharedfiles/filedetails/?id=895944018) and [LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896) you will have duplicate Storage categories. This has nothing to do with DocWorld, but I do not remove the extra category b/c it's required for SS to function.
 
 - Not a DocWorld issue, but to get full compatibility with [Simple Chains: Leather](https://github.com/Dubwise56/Rimefeller) you should also use the mod [Universal Fermenter](https://steamcommunity.com/workshop/filedetails/?id=2073225100).
 *******
