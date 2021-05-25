@@ -29,6 +29,7 @@ _DocWorld_ is one of the most ambitious efforts to reorganize RimWorld and RimWo
 | Walled Coolers | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
 | Walled Vents | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | - |
 | Walled Vitals Monitors | - | - | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) | ![GreenCheck](https://i.imgur.com/82Ft1JM.png) |
+| Walled Television | - | - | ![RedX](https://i.imgur.com/xo5vblp.png) | ![RedX](https://i.imgur.com/xo5vblp.png) |
 
 ## Efficient Power
 | **Item** | **Power Consumption** | **Misc** |
